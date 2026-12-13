@@ -4,6 +4,10 @@ Patch notes for Kula's FFXI Scythe Animations, newest first.
 
 ## Unreleased
 
+## 0.2.1 (2026-12-13)
+
+Maintenance update.
+
 ## 0.1.3 (2026-12-13)
 
 Maintenance update.
