@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.2.0.0</Version>
+    <AssemblyName>KulasFFXIScytheAnimations</AssemblyName>
+    <RootNamespace>KulasFFXIScytheAnimations</RootNamespace>
+    <Author>Kula Vermillion</Author>
+    <Name>Kula's FFXI Scythe Animations</Name>
+    <Punchline>Keep your Reaper scythe open while it is sheathed.</Punchline>
+    <Description>Keeps Reaper scythes unfolded on your back, the way scythes are carried in FINAL FANTASY XI. The sheathed pose and the sheathe animation are pointed at the open pose, and the patched files are applied through Penumbra as a temporary mod, so no game files are changed. Requires Penumbra. Use /kulascythe to open the settings.</Description>
+    <Tags>reaper;scythe;animation;penumbra;cosmetic</Tags>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Penumbra's official IPC package. -->
+    <PackageReference Include="Penumbra.Api" Version="5.19.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="images\icon.png" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+</Project>
