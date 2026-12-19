@@ -4,6 +4,8 @@ Patch notes for Kula's FFXI Scythe Animations, newest first.
 
 ## Unreleased
 
+## 0.2.2 (2026-12-19)
+
 **System**
 
 - The settings window has been redesigned to match Kula's Re-Chords.

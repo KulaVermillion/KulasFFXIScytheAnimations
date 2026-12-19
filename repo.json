@@ -3,7 +3,7 @@
     "Author": "Kula Vermillion",
     "Name": "Kula's FFXI Scythe Animations",
     "InternalName": "KulasFFXIScytheAnimations",
-    "AssemblyVersion": "0.2.1.0",
+    "AssemblyVersion": "0.2.2.0",
     "Description": "Keeps Reaper scythes unfolded on your back, the way scythes are carried in FINAL FANTASY XI. The sheathed pose and the sheathe animation are pointed at the open pose, and the patched files are applied through Penumbra as a temporary mod, so no game files are changed. Requires Penumbra. Use /kulascythe to open the settings.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -22,11 +22,11 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/KulaVermillion/KulasFFXIScytheAnimations",
     "IconUrl": "https://raw.githubusercontent.com/KulaVermillion/KulasFFXIScytheAnimations/main/images/icon.png",
-    "Changelog": "Maintenance update.",
+    "Changelog": "System\n\n- The settings window has been redesigned to match Kula's Re-Chords.\n- Colour themes have been added. By default the window follows the theme selected in the game.\n- Compact, Normal and Large sizes have been added for buttons and text.\n- The window is now divided into Scythe, Weapons and Settings tabs.",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797187652,
+    "LastUpdate": 1797707414,
     "DownloadLinkInstall": "https://github.com/KulaVermillion/KulasFFXIScytheAnimations/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/KulaVermillion/KulasFFXIScytheAnimations/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/KulaVermillion/KulasFFXIScytheAnimations/releases/latest/download/latest.zip"
