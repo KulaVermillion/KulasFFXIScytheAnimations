@@ -4,6 +4,13 @@ Patch notes for Kula's FFXI Scythe Animations, newest first.
 
 ## Unreleased
 
+**System**
+
+- The settings window has been redesigned to match Kula's Re-Chords.
+- Colour themes have been added. By default the window follows the theme selected in the game.
+- Compact, Normal and Large sizes have been added for buttons and text.
+- The window is now divided into Scythe, Weapons and Settings tabs.
+
 ## 0.2.1 (2026-12-13)
 
 Maintenance update.

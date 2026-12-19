@@ -21,5 +21,11 @@ public sealed class Configuration : IPluginConfiguration
     /// <summary>Extra w#### weapon IDs to patch, in case auto-detection misses a scythe.</summary>
     public List<ushort> ExtraWeaponIds { get; set; } = new();
 
+    /// <summary>"Match" follows the game's theme setting; otherwise a theme name from Theme.Names.</summary>
+    public string Theme { get; set; } = "Match";
+
+    /// <summary>Button and text size: 0 compact, 1 normal, 2 large.</summary>
+    public int Size { get; set; } = 1;
+
     public void Save() => Plugin.PluginInterface.SavePluginConfig(this);
 }
